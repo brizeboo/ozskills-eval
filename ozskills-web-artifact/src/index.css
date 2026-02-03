@@ -1,0 +1,127 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Pokemon Palette Variables */
+    --pokemon-red: #EE1515;
+    --pokemon-yellow: #FFDE00;
+    --grass-green: #78C850;
+    --fire-orange: #F08030;
+    --bg-cream: #FFF8DC;
+    --text-charcoal: #2B2B2B;
+    --border-dark: #3D3D3D;
+
+    /* Shadcn/UI HSL Variables Mapped to Pokemon Palette */
+    --background: 48 100% 93%; /* Cream #FFF8DC */
+    --foreground: 0 0% 17%; /* Charcoal #2B2B2B */
+
+    --card: 0 0% 100%; /* White */
+    --card-foreground: 0 0% 17%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 17%;
+
+    --primary: 0 86% 51%; /* Red #EE1515 */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 52 100% 50%; /* Yellow #FFDE00 */
+    --secondary-foreground: 0 0% 17%;
+
+    --muted: 48 50% 90%;
+    --muted-foreground: 0 0% 40%;
+
+    --accent: 100 48% 63%; /* Green #78C850 */
+    --accent-foreground: 0 0% 17%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 0 0% 24%; /* Border Dark #3D3D3D */
+    --input: 0 0% 24%;
+    --ring: 0 86% 51%;
+
+    --radius: 0px;
+
+    /* Fonts */
+    --font-pixel: 'Press Start 2P', sans-serif;
+    --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-code: 'JetBrains Mono', 'Fira Code', monospace;
+  }
+
+  .dark {
+    --background: 0 0% 17%; /* Charcoal */
+    --foreground: 48 100% 93%; /* Cream */
+
+    --card: 0 0% 20%;
+    --card-foreground: 48 100% 93%;
+
+    --popover: 0 0% 20%;
+    --popover-foreground: 48 100% 93%;
+
+    --primary: 0 86% 51%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 52 100% 50%;
+    --secondary-foreground: 0 0% 17%;
+
+    --muted: 0 0% 30%;
+    --muted-foreground: 0 0% 70%;
+
+    --accent: 100 48% 63%;
+    --accent-foreground: 0 0% 17%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 48 100% 93%;
+    --input: 48 100% 93%;
+    --ring: 0 86% 51%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-pixel);
+  }
+  
+  /* Pixel Art Scrollbar */
+  ::-webkit-scrollbar {
+    width: 12px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--bg-cream);
+    border-left: 2px solid var(--border-dark);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--pokemon-red);
+    border: 2px solid var(--border-dark);
+    box-shadow: inset -2px -2px 0px rgba(0,0,0,0.2);
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--pokemon-red-dark);
+  }
+}
+
+@layer components {
+  .pixel-border {
+    border: 4px solid var(--border-dark);
+    box-shadow: 4px 4px 0 var(--border-dark);
+  }
+  
+  .pixel-card {
+    @apply bg-card text-card-foreground border-4 border-border shadow-[4px_4px_0_0_hsl(var(--border))];
+  }
+
+  .pixel-btn {
+    @apply font-pixel uppercase tracking-wider transition-all active:translate-x-[2px] active:translate-y-[2px] active:shadow-[2px_2px_0_0_hsl(var(--border))];
+  }
+}

@@ -1,0 +1,44 @@
+version: '3.8'
+
+services:
+  redis:
+    image: redis:latest
+    container_name: ozskills-redis
+    command: redis-server --requirepass ozskills123
+    ports:
+      - "6379:6379"
+    restart: always
+
+  postgres:
+    image: postgres:latest
+    container_name: ozskills-postgres
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ozskills123
+      POSTGRES_DB: ozskills
+    ports:
+      - "5432:5432"
+    restart: always
+
+  minio:
+    image: minio/minio
+    container_name: ozskills-minio
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: admin
+      MINIO_ROOT_PASSWORD: ozskills123
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    restart: always
+
+  rabbitmq:
+    image: rabbitmq:management
+    container_name: ozskills-rabbitmq
+    environment:
+      RABBITMQ_DEFAULT_USER: user
+      RABBITMQ_DEFAULT_PASS: ozskills123
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+    restart: always

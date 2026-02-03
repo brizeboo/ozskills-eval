@@ -1,0 +1,157 @@
+{
+  "app": {
+    "title": "OzSkills EVAL",
+    "dashboard": "Dashboard",
+    "skills": "Skills",
+    "tests": "Tests",
+    "reports": "Reports",
+    "strategies": "Strategies",
+    "logout": "Logout",
+    "language": "Language",
+    "english": "English",
+    "chinese": "中文"
+  },
+  "login": {
+    "title": "OzSkills EVAL",
+    "description": "Enter your credentials to access the workbench.",
+    "username": "Username",
+    "password": "Password",
+    "cancel": "Cancel",
+    "submit": "Login"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "totalSkills": "Total Skills",
+    "activeTests": "Active Tests",
+    "completedTests": "Completed Tests",
+    "avgExecutionTime": "Avg Execution Time",
+    "recentActivity": "Recent Activity",
+    "recentActivityDesc": "Recent test runs and skill updates will appear here.",
+    "systemStatus": "System Status",
+    "sandboxEnv": "Sandbox Environment",
+    "dockerService": "Docker Service",
+    "taskOrchestrator": "Task Orchestrator",
+    "active": "Active",
+    "running": "Running",
+    "operational": "Operational",
+    "fromLastMonth": "+2 from last month",
+    "runningNow": "Running now",
+    "fromLastWeek": "+12% from last week",
+    "fromLastWeekTime": "-2s from last week"
+  },
+  "skills": {
+    "title": "Skills Management",
+    "uploadButton": "Upload Skill",
+    "uploadTitle": "Upload New Skill",
+    "uploadDesc": "Upload a .zip file containing your skill code.",
+    "installedTitle": "Installed Skills",
+    "installedDesc": "Manage your uploaded skills and their versions.",
+    "table": {
+      "name": "Name",
+      "version": "Version",
+      "description": "Description",
+      "uploaded": "Uploaded",
+      "actions": "Actions"
+    },
+    "actions": {
+      "onlineEdit": "Online Edit",
+      "viewDetails": "View Details",
+      "delete": "Delete"
+    },
+    "form": {
+      "fileLabel": "Skill Package (.zip)",
+      "descLabel": "Description",
+      "descPlaceholder": "Type your message here.",
+      "submit": "Upload"
+    }
+  },
+  "tests": {
+    "title": "Test Management",
+    "newTestButton": "New Test",
+    "createTitle": "Create New Test Task",
+    "createDesc": "Configure the parameters for the new evaluation task.",
+    "recentTitle": "Recent Tests",
+    "recentDesc": "View status and results of evaluation tasks.",
+    "table": {
+      "id": "ID",
+      "name": "Name",
+      "model": "Model",
+      "status": "Status",
+      "result": "Result",
+      "duration": "Duration",
+      "actions": "Actions"
+    },
+    "form": {
+      "testName": "Test Name",
+      "testNamePlaceholder": "e.g. JSON Parsing",
+      "modelStrategy": "Model Strategy",
+      "selectModel": "Select Model",
+      "prompt": "Initial Prompt",
+      "promptPlaceholder": "Describe the task for the agent...",
+      "cliTool": "CLI Tool",
+      "selectTool": "Select Tool",
+      "controlGroup": "Control Group",
+      "selectGroup": "Select Group",
+      "expected": "Expected Result",
+      "expectedPlaceholder": "Define success criteria or expected output...",
+      "submit": "Create & Run",
+      "groups": {
+        "control": "No Skills (Control)",
+        "experiment": "With Skills (Experiment)"
+      }
+    },
+    "actions": {
+      "viewReport": "View Report"
+    }
+  },
+  "reports": {
+    "title": "Evaluation Reports",
+    "metricsTab": "Metrics Overview",
+    "detailsTab": "Detailed Analysis",
+    "metrics": {
+      "avgTokenUsage": "Avg Token Usage",
+      "tokensPerTask": "Tokens per task",
+      "successRate": "Success Rate",
+      "resultExpectation": "Result Expectation",
+      "speedScore": "Speed Score",
+      "executionVelocity": "Execution Velocity",
+      "stability": "Stability",
+      "reuseConsistency": "Reuse Consistency"
+    },
+    "analysis": {
+      "title": "7 Dimensions Analysis",
+      "description": "Comprehensive breakdown of skill performance.",
+      "dimensions": {
+        "tokenUsage": "Token Usage",
+        "demandUnderstanding": "Demand Understanding",
+        "resultExpectation": "Result Expectation",
+        "executionSpeed": "Execution Speed",
+        "reuseStability": "Reuse Stability",
+        "modelAdaptability": "Model Adaptability",
+        "cliAdaptability": "CLI Adaptability"
+      }
+    },
+    "comparison": {
+      "title": "Model Comparison",
+      "description": "Performance across different models."
+    }
+  },
+  "strategies": {
+    "title": "Model Strategy Management",
+    "apiKeysTab": "API Keys",
+    "customTab": "Custom Models",
+    "apiKeys": {
+      "title": "API Key Configuration",
+      "description": "Manage your API keys for various model providers.",
+      "save": "Save Changes"
+    },
+    "custom": {
+      "title": "Custom Model Integration",
+      "description": "Configure endpoints for local or custom model services.",
+      "enable": "Enable Custom Model Service",
+      "endpoint": "Endpoint URL",
+      "modelName": "Model Name",
+      "connect": "Connect & Save"
+    }
+  }
+}

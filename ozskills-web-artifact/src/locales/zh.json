@@ -1,0 +1,157 @@
+{
+  "app": {
+    "title": "OzSkills EVAL",
+    "dashboard": "仪表盘",
+    "skills": "技能管理",
+    "tests": "测试任务",
+    "reports": "评测报告",
+    "strategies": "模型策略",
+    "logout": "退出登录",
+    "language": "语言",
+    "english": "English",
+    "chinese": "中文"
+  },
+  "login": {
+    "title": "OzSkills EVAL",
+    "description": "请输入凭证以访问工作台。",
+    "username": "用户名",
+    "password": "密码",
+    "cancel": "取消",
+    "submit": "登录"
+  },
+  "dashboard": {
+    "title": "仪表盘",
+    "totalSkills": "技能总数",
+    "activeTests": "活跃测试",
+    "completedTests": "已完成测试",
+    "avgExecutionTime": "平均执行时间",
+    "recentActivity": "最近活动",
+    "recentActivityDesc": "最近的测试运行和技能更新将显示在这里。",
+    "systemStatus": "系统状态",
+    "sandboxEnv": "沙盒环境",
+    "dockerService": "Docker 服务",
+    "taskOrchestrator": "任务编排器",
+    "active": "活跃",
+    "running": "运行中",
+    "operational": "正常运行",
+    "fromLastMonth": "较上月 +2",
+    "runningNow": "正在运行",
+    "fromLastWeek": "较上周 +12%",
+    "fromLastWeekTime": "较上周 -2s"
+  },
+  "skills": {
+    "title": "技能管理",
+    "uploadButton": "上传技能",
+    "uploadTitle": "上传新技能",
+    "uploadDesc": "上传包含技能代码的 .zip 文件。",
+    "installedTitle": "已安装技能",
+    "installedDesc": "管理已上传的技能及其版本。",
+    "table": {
+      "name": "名称",
+      "version": "版本",
+      "description": "描述",
+      "uploaded": "上传时间",
+      "actions": "操作"
+    },
+    "actions": {
+      "onlineEdit": "在线编辑",
+      "viewDetails": "查看详情",
+      "delete": "删除"
+    },
+    "form": {
+      "fileLabel": "技能包 (.zip)",
+      "descLabel": "描述",
+      "descPlaceholder": "在此输入描述信息。",
+      "submit": "上传"
+    }
+  },
+  "tests": {
+    "title": "测试管理",
+    "newTestButton": "新建测试",
+    "createTitle": "创建新测试任务",
+    "createDesc": "配置新评测任务的参数。",
+    "recentTitle": "最近测试",
+    "recentDesc": "查看评测任务的状态和结果。",
+    "table": {
+      "id": "ID",
+      "name": "名称",
+      "model": "模型",
+      "status": "状态",
+      "result": "结果",
+      "duration": "耗时",
+      "actions": "操作"
+    },
+    "form": {
+      "testName": "测试名称",
+      "testNamePlaceholder": "例如：JSON 解析",
+      "modelStrategy": "模型策略",
+      "selectModel": "选择模型",
+      "prompt": "初始提示词",
+      "promptPlaceholder": "描述代理的任务...",
+      "cliTool": "CLI 工具",
+      "selectTool": "选择工具",
+      "controlGroup": "对照组",
+      "selectGroup": "选择分组",
+      "expected": "预期结果",
+      "expectedPlaceholder": "定义成功标准或预期输出...",
+      "submit": "创建并运行",
+      "groups": {
+        "control": "无技能 (对照组)",
+        "experiment": "有技能 (实验组)"
+      }
+    },
+    "actions": {
+      "viewReport": "查看报告"
+    }
+  },
+  "reports": {
+    "title": "评测报告",
+    "metricsTab": "指标概览",
+    "detailsTab": "详细分析",
+    "metrics": {
+      "avgTokenUsage": "平均 Token 使用量",
+      "tokensPerTask": "每任务 Token",
+      "successRate": "成功率",
+      "resultExpectation": "结果预期度",
+      "speedScore": "速度评分",
+      "executionVelocity": "执行速度",
+      "stability": "稳定性",
+      "reuseConsistency": "复用一致性"
+    },
+    "analysis": {
+      "title": "7 大维度分析",
+      "description": "技能表现的综合细分。",
+      "dimensions": {
+        "tokenUsage": "Token 使用量",
+        "demandUnderstanding": "需求理解度",
+        "resultExpectation": "结果预期度",
+        "executionSpeed": "执行速度",
+        "reuseStability": "复用稳定性",
+        "modelAdaptability": "模型适配度",
+        "cliAdaptability": "CLI 适配度"
+      }
+    },
+    "comparison": {
+      "title": "模型对比",
+      "description": "不同模型下的表现。"
+    }
+  },
+  "strategies": {
+    "title": "模型策略管理",
+    "apiKeysTab": "API 密钥",
+    "customTab": "自定义模型",
+    "apiKeys": {
+      "title": "API 密钥配置",
+      "description": "管理各个模型提供商的 API 密钥。",
+      "save": "保存更改"
+    },
+    "custom": {
+      "title": "自定义模型集成",
+      "description": "配置本地或自定义模型服务的端点。",
+      "enable": "启用自定义模型服务",
+      "endpoint": "端点 URL",
+      "modelName": "模型名称",
+      "connect": "连接并保存"
+    }
+  }
+}
